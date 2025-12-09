@@ -1,0 +1,142 @@
+{
+  "price": {
+    "cheap": {
+      "type": "trapezoidal",
+      "params": [
+        0,
+        0,
+        600,
+        800
+      ]
+    },
+    "medium": {
+      "type": "triangular",
+      "params": [
+        600,
+        1000,
+        1400
+      ]
+    },
+    "expensive": {
+      "type": "trapezoidal",
+      "params": [
+        1200,
+        1600,
+        3000,
+        3000
+      ]
+    }
+  },
+  "ram": {
+    "small": {
+      "type": "trapezoidal",
+      "params": [
+        0,
+        0,
+        6,
+        10
+      ]
+    },
+    "medium": {
+      "type": "triangular",
+      "params": [
+        8,
+        12,
+        18
+      ]
+    },
+    "large": {
+      "type": "trapezoidal",
+      "params": [
+        16,
+        24,
+        64,
+        64
+      ]
+    }
+  },
+  "storage": {
+    "small": {
+      "type": "trapezoidal",
+      "params": [
+        0,
+        0,
+        200,
+        300
+      ]
+    },
+    "medium": {
+      "type": "triangular",
+      "params": [
+        256,
+        512,
+        768
+      ]
+    },
+    "large": {
+      "type": "trapezoidal",
+      "params": [
+        512,
+        1024,
+        4096,
+        4096
+      ]
+    }
+  },
+  "screen_resolution": {
+    "low": {
+      "type": "trapezoidal",
+      "params": [
+        0,
+        0,
+        1366,
+        1600
+      ]
+    },
+    "medium": {
+      "type": "triangular",
+      "params": [
+        1600,
+        1920,
+        2560
+      ]
+    },
+    "high": {
+      "type": "trapezoidal",
+      "params": [
+        2560,
+        3840,
+        7680,
+        7680
+      ]
+    }
+  },
+  "benchmark_score": {
+    "low": {
+      "type": "trapezoidal",
+      "params": [
+        0,
+        0,
+        6000,
+        8000
+      ]
+    },
+    "medium": {
+      "type": "triangular",
+      "params": [
+        7000,
+        9000,
+        11000
+      ]
+    },
+    "high": {
+      "type": "trapezoidal",
+      "params": [
+        10000,
+        12000,
+        20000,
+        20000
+      ]
+    }
+  }
+}

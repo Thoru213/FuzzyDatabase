@@ -1,0 +1,12 @@
+# Laptop Recommendation System
+# Python requirements file
+
+# No external dependencies required!
+# This system is built using only Python standard library:
+# - tkinter (GUI framework - comes with Python)
+# - json (data storage)
+# - os (file operations)
+# - math (mathematical functions for fuzzy logic)
+# - typing (type hints)
+
+# Python version required: 3.7+
