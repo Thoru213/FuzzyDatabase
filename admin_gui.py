@@ -177,7 +177,7 @@ class AdminGUI:
                 laptop['id'],
                 laptop['brand'],
                 laptop['processor'],
-                f"${laptop['price']:.2f}",
+                f"Rp {laptop['price']:,.0f}",
                 f"{laptop['ram']}GB",
                 f"{laptop['storage']}GB"
             ))
@@ -194,7 +194,7 @@ class AdminGUI:
                 details = f"Laptop ID: {laptop['id']}\n\n"
                 details += f"Brand: {laptop['brand']}\n"
                 details += f"Processor: {laptop['processor']}\n"
-                details += f"Price: ${laptop['price']:.2f}\n"
+                details += f"Price: Rp {laptop['price']:,.0f}\n"
                 details += f"RAM: {laptop['ram']} GB\n"
                 details += f"Storage: {laptop['storage']} GB\n"
                 details += f"Screen Resolution: {laptop['screen_resolution']}\n"
@@ -254,7 +254,7 @@ class AdminGUI:
         fields = [
             ('Brand', 'brand', 'string'),
             ('Processor', 'processor', 'string'),
-            ('Price ($)', 'price', 'float'),
+            ('Price (Rp)', 'price', 'float'),
             ('RAM (GB)', 'ram', 'int'),
             ('Storage (GB)', 'storage', 'int'),
             ('Screen Resolution', 'screen_resolution', 'int'),

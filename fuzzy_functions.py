@@ -1,9 +1,9 @@
 """
 Fuzzy Membership Functions Module
 Implements various fuzzy membership functions with configurable parameters
+All computations implemented manually without external libraries
 """
 
-import math
 import json
 import os
 from typing import Dict, Callable
@@ -45,15 +45,15 @@ class FuzzyMembershipFunctions:
             "price": {
                 "cheap": {
                     "type": "trapezoidal",
-                    "params": [0, 0, 600, 800]
+                    "params": [0, 0, 9500000, 12500000]
                 },
                 "medium": {
                     "type": "triangular",
-                    "params": [600, 1000, 1400]
+                    "params": [9500000, 15500000, 22000000]
                 },
                 "expensive": {
                     "type": "trapezoidal",
-                    "params": [1200, 1600, 3000, 3000]
+                    "params": [19000000, 25000000, 47000000, 47000000]
                 }
             },
             "ram": {
@@ -146,6 +146,21 @@ class FuzzyMembershipFunctions:
         return 0.0
     
     @staticmethod
+    def manual_exp(x: float) -> float:
+        """
+        Manual implementation of exponential function using Taylor series
+        e^x = 1 + x + x^2/2! + x^3/3! + x^4/4! + ...
+        """
+        result = 1.0
+        term = 1.0
+        for i in range(1, 100):  # 100 iterations for precision
+            term *= x / i
+            result += term
+            if abs(term) < 1e-10:  # Convergence check
+                break
+        return result
+    
+    @staticmethod
     def gaussian(x: float, mean: float, std_dev: float) -> float:
         """
         Gaussian membership function
@@ -155,7 +170,7 @@ class FuzzyMembershipFunctions:
         if std_dev == 0:
             return 1.0 if x == mean else 0.0
         exponent = -((x - mean) ** 2) / (2 * (std_dev ** 2))
-        return math.exp(exponent)
+        return FuzzyMembershipFunctions.manual_exp(exponent)
     
     def get_membership_value(self, attribute: str, fuzzy_set: str, value: float) -> float:
         """

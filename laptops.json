@@ -12,18 +12,6 @@
     "storage_slot": true
   },
   {
-    "id": 2,
-    "brand": "HP",
-    "processor": "AMD Ryzen 5 5500U",
-    "price": 700.0,
-    "ram": 16,
-    "storage": 512,
-    "screen_resolution": 1920,
-    "benchmark_score": 8200,
-    "ram_slot": false,
-    "storage_slot": true
-  },
-  {
     "id": 3,
     "brand": "Lenovo",
     "processor": "Intel i7-1165G7",
@@ -60,18 +48,6 @@
     "storage_slot": false
   },
   {
-    "id": 6,
-    "brand": "MSI",
-    "processor": "Intel i9-11900H",
-    "price": 2200.0,
-    "ram": 32,
-    "storage": 2048,
-    "screen_resolution": 3840,
-    "benchmark_score": 15000,
-    "ram_slot": true,
-    "storage_slot": true
-  },
-  {
     "id": 7,
     "brand": "Apple",
     "processor": "M1",
@@ -82,17 +58,5 @@
     "benchmark_score": 11000,
     "ram_slot": false,
     "storage_slot": false
-  },
-  {
-    "id": 8,
-    "brand": "Samsung",
-    "processor": "Intel i5-1135G7",
-    "price": 900.0,
-    "ram": 8,
-    "storage": 256,
-    "screen_resolution": 1920,
-    "benchmark_score": 7800,
-    "ram_slot": true,
-    "storage_slot": true
   }
 ]

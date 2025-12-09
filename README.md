@@ -203,7 +203,7 @@ Each laptop has the following attributes:
 | `id` | int | Unique identifier (auto-generated) |
 | `brand` | string | Laptop brand (e.g., "Dell", "HP") |
 | `processor` | string | CPU model (e.g., "Intel i5-1135G7") |
-| `price` | float | Price in USD |
+| `price` | float | Price in IDR (Indonesian Rupiah) |
 | `ram` | int | RAM size in GB |
 | `storage` | int | Storage capacity in GB |
 | `screen_resolution` | int | Horizontal resolution (e.g., 1920, 2560) |
@@ -215,10 +215,10 @@ Each laptop has the following attributes:
 
 ## Default Fuzzy Sets
 
-### Price (USD)
-- **Cheap**: Trapezoidal [0, 0, 600, 800]
-- **Medium**: Triangular [600, 1000, 1400]
-- **Expensive**: Trapezoidal [1200, 1600, 3000, 3000]
+### Price (IDR)
+- **Cheap**: Trapezoidal [0, 0, 9,500,000, 12,500,000]
+- **Medium**: Triangular [9,500,000, 15,500,000, 22,000,000]
+- **Expensive**: Trapezoidal [19,000,000, 25,000,000, 47,000,000, 47,000,000]
 
 ### RAM (GB)
 - **Small**: Trapezoidal [0, 0, 6, 10]
@@ -326,14 +326,14 @@ Delete `laptops.json` and `fuzzy_config.json` and restart the app to regenerate 
 ## Sample Data
 
 The system comes with 8 pre-loaded laptops:
-1. Dell - Intel i5, $650, 8GB RAM
-2. HP - AMD Ryzen 5, $700, 16GB RAM
-3. Lenovo - Intel i7, $1200, 16GB RAM
-4. ASUS - AMD Ryzen 7, $1500, 32GB RAM
-5. Acer - Intel i3, $450, 4GB RAM
-6. MSI - Intel i9, $2200, 32GB RAM
-7. Apple - M1, $1800, 16GB RAM
-8. Samsung - Intel i5, $900, 8GB RAM
+1. Dell - Intel i5, Rp 10,200,000, 8GB RAM
+2. HP - AMD Ryzen 5, Rp 11,000,000, 16GB RAM
+3. Lenovo - Intel i7, Rp 18,800,000, 16GB RAM
+4. ASUS - AMD Ryzen 7, Rp 23,500,000, 32GB RAM
+5. Acer - Intel i3, Rp 7,000,000, 4GB RAM
+6. MSI - Intel i9, Rp 34,500,000, 32GB RAM
+7. Apple - M1, Rp 28,200,000, 16GB RAM
+8. Samsung - Intel i5, Rp 14,100,000, 8GB RAM
 
 ---
 

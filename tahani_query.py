@@ -1,6 +1,7 @@
 """
 Tahani Fuzzy Query Engine
 Implements the Tahani fuzzy database model for querying laptops
+All computations implemented manually without external libraries
 """
 
 from typing import List, Dict, Optional
@@ -53,11 +54,17 @@ class TahaniFuzzyQuery:
             # Calculate overall membership based on operator
             if membership_degrees:
                 if operator.upper() == "AND":
-                    # AND operator: take minimum (intersection)
-                    overall_membership = min(membership_degrees)
+                    # AND operator: take minimum (intersection) - manual implementation
+                    overall_membership = membership_degrees[0]
+                    for degree in membership_degrees[1:]:
+                        if degree < overall_membership:
+                            overall_membership = degree
                 else:  # OR
-                    # OR operator: take maximum (union)
-                    overall_membership = max(membership_degrees)
+                    # OR operator: take maximum (union) - manual implementation
+                    overall_membership = membership_degrees[0]
+                    for degree in membership_degrees[1:]:
+                        if degree > overall_membership:
+                            overall_membership = degree
                 
                 # Only include laptops with non-zero membership
                 if overall_membership > 0:
@@ -68,8 +75,13 @@ class TahaniFuzzyQuery:
                     }
                     results.append(result)
         
-        # Sort by membership degree in descending order
-        results.sort(key=lambda x: x['membership_degree'], reverse=True)
+        # Sort by membership degree in descending order - manual bubble sort implementation
+        n = len(results)
+        for i in range(n):
+            for j in range(0, n-i-1):
+                if results[j]['membership_degree'] < results[j+1]['membership_degree']:
+                    # Swap
+                    results[j], results[j+1] = results[j+1], results[j]
         
         return results
     
@@ -123,7 +135,7 @@ class TahaniFuzzyQuery:
         individual = result['individual_memberships']
         
         output = f"\n{laptop['brand']} - {laptop['processor']}\n"
-        output += f"  Price: ${laptop['price']:.2f}\n"
+        output += f"  Price: Rp {laptop['price']:,.0f}\n"
         output += f"  RAM: {laptop['ram']}GB | Storage: {laptop['storage']}GB\n"
         output += f"  Resolution: {laptop['screen_resolution']}p\n"
         output += f"  Benchmark: {laptop['benchmark_score']}\n"

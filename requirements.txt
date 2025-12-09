@@ -2,11 +2,19 @@
 # Python requirements file
 
 # No external dependencies required!
-# This system is built using only Python standard library:
+# This system is built using only Python standard library with ALL computations
+# implemented manually without any external mathematical libraries.
+
+# All mathematical operations (exp, min, max, sort) are manually implemented:
+# - Exponential function: Taylor series expansion
+# - Min/Max operations: Manual comparison loops
+# - Sorting: Bubble sort algorithm
+# - Fuzzy membership functions: Custom implementations
+
+# Standard library modules used:
 # - tkinter (GUI framework - comes with Python)
 # - json (data storage)
 # - os (file operations)
-# - math (mathematical functions for fuzzy logic)
 # - typing (type hints)
 
 # Python version required: 3.7+
